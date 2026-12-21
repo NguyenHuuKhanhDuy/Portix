@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: 'Portix — Self-hosted tunnels for your local apps',
     description:
-      'Portix lets you securely expose your local applications through public URLs using your own self-hosted tunnel server.',
+      'Portix lets you expose your local applications through public URLs using your own self-hosted tunnel server.',
   },
   themeToggle: {
     switchToLight: 'Switch to light theme',
@@ -23,16 +23,16 @@ export const en: Dictionary = {
     githubCta: 'View on GitHub',
   },
   features: {
-    heading: 'Everything you need to expose local apps',
+    heading: 'Expose local apps from your own server',
     subheading: 'A simple CLI workflow for opening tunnels, running entirely on infrastructure you control.',
     items: [
       {
         title: 'Self-hosted',
-        description: 'Run your own tunnel server on your own domain and infrastructure — no third-party relay in between.',
+        description: 'Run your own tunnel server on your own domain and infrastructure, with no third-party relay in between.',
       },
       {
         title: 'Live traffic inspector',
-        description: 'Watch every request hit your tunnel in real time from a local web dashboard, no extra setup required.',
+        description: 'A built-in local web dashboard shows every request hitting your tunnel in real time.',
       },
       {
         title: 'Familiar CLI',
@@ -49,7 +49,7 @@ export const en: Dictionary = {
     ],
   },
   cliDemo: {
-    heading: 'One command, live traffic',
+    heading: 'Open a tunnel, watch live traffic',
     subheading: 'Open a tunnel and watch requests come through as they happen.',
     httpRequestsLabel: 'HTTP Requests',
     tableHeaders: {
@@ -62,7 +62,7 @@ export const en: Dictionary = {
   architecture: {
     heading: 'How a tunnel works',
     subheading:
-      'The Client opens a long-lived control connection to the Server and registers a subdomain. When a public request arrives, the Server signals the Client, which opens a data connection back to relay bytes in both directions — including WebSocket upgrades.',
+      'The Client opens a long-lived control connection to the Server and registers a subdomain. When a public request arrives, the Server signals the Client, which opens a data connection back to relay bytes in both directions, including WebSocket upgrades.',
     flowDiagramAriaLabel:
       'A request flows from your app through the Client and Server to a public visitor, and the response flows back.',
     flowNodes: [
@@ -85,13 +85,13 @@ export const en: Dictionary = {
       {
         title: 'Shared',
         description:
-          'The wire protocol code used by both Server and Client — message framing, types, and header handling.',
+          'The wire protocol code used by both Server and Client: message framing, types, and header handling.',
       },
     ],
   },
   download: {
     heading: 'Download Portix',
-    subheading: 'Grab the latest build for your platform — extract and run, no install needed.',
+    subheading: 'Grab the latest build for your platform. Extract it and run; nothing to install.',
     windowsTitle: 'Windows',
     windowsBit: '64-bit',
     macosTitle: 'macOS',
@@ -163,7 +163,7 @@ export const en: Dictionary = {
     readSetupGuideCta: 'Read the full setup guide',
   },
   footer: {
-    tagline: 'Portix — a self-hosted tunnel server.',
+    tagline: 'Portix, a self-hosted tunnel server.',
     madeBy: 'Made by',
     githubLabel: 'GitHub',
   },

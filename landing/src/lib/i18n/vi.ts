@@ -4,7 +4,7 @@ export const vi: Dictionary = {
   meta: {
     title: 'Portix — Tunnel tự lưu trữ cho ứng dụng local của bạn',
     description:
-      'Portix giúp bạn công khai ứng dụng chạy trên máy local qua URL công khai, sử dụng chính tunnel server do bạn tự lưu trữ.',
+      'Portix giúp bạn đưa ứng dụng chạy trên máy local ra URL công khai, dùng tunnel server do chính bạn tự lưu trữ.',
   },
   themeToggle: {
     switchToLight: 'Chuyển sang giao diện sáng',
@@ -18,21 +18,21 @@ export const vi: Dictionary = {
     badge: 'Tunnel tự lưu trữ',
     heading: 'Portix',
     subheading:
-      'Công khai một cổng local qua URL công khai được phục vụ bởi tunnel server của riêng bạn, kèm công cụ theo dõi traffic trực tiếp.',
+      'Đưa một cổng local ra internet qua URL công khai do tunnel server của riêng bạn phục vụ, kèm công cụ theo dõi traffic trực tiếp.',
     downloadCta: 'Tải xuống',
     githubCta: 'Xem trên GitHub',
   },
   features: {
-    heading: 'Mọi thứ bạn cần để công khai ứng dụng local',
+    heading: 'Đưa ứng dụng local ra internet từ server của bạn',
     subheading: 'Quy trình CLI đơn giản để mở tunnel, chạy hoàn toàn trên hạ tầng do bạn kiểm soát.',
     items: [
       {
         title: 'Tự lưu trữ',
-        description: 'Chạy tunnel server của riêng bạn trên domain và hạ tầng của chính bạn — không qua relay trung gian của bên thứ ba.',
+        description: 'Chạy tunnel server của riêng bạn trên domain và hạ tầng của chính bạn, không qua relay trung gian của bên thứ ba.',
       },
       {
         title: 'Theo dõi traffic trực tiếp',
-        description: 'Xem từng request đi qua tunnel theo thời gian thực từ dashboard web local, không cần thiết lập thêm.',
+        description: 'Xem từng request đi qua tunnel theo thời gian thực trên dashboard web local có sẵn.',
       },
       {
         title: 'CLI quen thuộc',
@@ -40,7 +40,7 @@ export const vi: Dictionary = {
       },
       {
         title: 'Tunnel HTTP & HTTPS',
-        description: 'Công khai ứng dụng local qua HTTP hoặc HTTPS thông qua tunnel, bao gồm cả nâng cấp WebSocket.',
+        description: 'Đưa ứng dụng local ra internet qua HTTP hoặc HTTPS thông qua tunnel, bao gồm cả nâng cấp WebSocket.',
       },
       {
         title: 'Quản lý tunnel đơn giản',
@@ -49,7 +49,7 @@ export const vi: Dictionary = {
     ],
   },
   cliDemo: {
-    heading: 'Một lệnh, traffic trực tiếp',
+    heading: 'Mở tunnel, xem traffic trực tiếp',
     subheading: 'Mở một tunnel và xem request đổ về ngay khi chúng xảy ra.',
     httpRequestsLabel: 'HTTP Requests',
     tableHeaders: {
@@ -62,7 +62,7 @@ export const vi: Dictionary = {
   architecture: {
     heading: 'Tunnel hoạt động như thế nào',
     subheading:
-      'Client mở một kết nối điều khiển lâu dài đến Server và đăng ký một subdomain. Khi có request công khai đến, Server báo hiệu cho Client, Client sẽ mở một kết nối dữ liệu để chuyển tiếp byte theo cả hai chiều — bao gồm cả nâng cấp WebSocket.',
+      'Client mở một kết nối điều khiển lâu dài đến Server và đăng ký một subdomain. Khi có request công khai đến, Server báo hiệu cho Client, Client sẽ mở một kết nối dữ liệu để chuyển tiếp byte theo cả hai chiều, bao gồm cả nâng cấp WebSocket.',
     flowDiagramAriaLabel:
       'Request đi từ ứng dụng của bạn qua Client và Server đến người truy cập công khai, rồi phản hồi quay ngược lại.',
     flowNodes: [
@@ -85,13 +85,13 @@ export const vi: Dictionary = {
       {
         title: 'Shared',
         description:
-          'Mã giao thức truyền tải dùng chung bởi cả Server và Client — đóng gói message, kiểu dữ liệu, và xử lý header.',
+          'Mã giao thức truyền tải dùng chung bởi cả Server và Client: đóng gói message, kiểu dữ liệu, và xử lý header.',
       },
     ],
   },
   download: {
     heading: 'Tải Portix',
-    subheading: 'Lấy bản build mới nhất cho nền tảng của bạn — giải nén và chạy, không cần cài đặt.',
+    subheading: 'Lấy bản build mới nhất cho nền tảng của bạn. Giải nén và chạy, không cần cài đặt.',
     windowsTitle: 'Windows',
     windowsBit: '64-bit',
     macosTitle: 'macOS',
@@ -147,13 +147,13 @@ export const vi: Dictionary = {
       },
       {
         title: 'Mở một tunnel',
-        description: 'Công khai một cổng local và chia sẻ URL công khai mà nó in ra.',
+        description: 'Đưa một cổng local ra internet và chia sẻ URL công khai mà nó in ra.',
       },
     ],
     cliReferenceSummary: 'Tra cứu CLI',
     cliCommands: [
-      { description: 'Công khai một cổng HTTP local qua tunnel công khai.' },
-      { description: 'Công khai một cổng HTTPS local qua tunnel công khai.' },
+      { description: 'Đưa một cổng HTTP local ra internet qua tunnel.' },
+      { description: 'Đưa một cổng HTTPS local ra internet qua tunnel.' },
       { description: 'Liệt kê các tunnel đang mở.' },
       { description: 'Đóng một tunnel theo id.' },
       { description: 'Lưu API token cá nhân cho máy này.' },
@@ -163,7 +163,7 @@ export const vi: Dictionary = {
     readSetupGuideCta: 'Đọc hướng dẫn thiết lập đầy đủ',
   },
   footer: {
-    tagline: 'Portix — một tunnel server tự lưu trữ.',
+    tagline: 'Portix, một tunnel server tự lưu trữ.',
     madeBy: 'Được tạo bởi',
     githubLabel: 'GitHub',
   },
